@@ -26,7 +26,7 @@ Each section includes:
 
 ## 📂 Repository Contents
 ```
-📦 cesa-ai-intro-numpy-pandas-matplotlib
+📦 Pandas_Numpy_Matplotlib_Basic
 ┣ 📜 README.md
 ┣ 📊 sales_data.csv
 ┗ 🧮 Numpy_Pandas_Matplotlib_Webinar.ipynb
@@ -42,8 +42,8 @@ Each section includes:
 
 ```bash
 # Example
-git clone https://github.com/<your-username>/cesa-ai-intro-numpy-pandas-matplotlib.git
-cd cesa-ai-intro-numpy-pandas-matplotlib
+git clone https://github.com/Mhrshd-fllh/Pandas_Numpy_Matplotlib_Basic.git
+cd Pandas_Numpy_Matplotlib_Basic
 jupyter notebook Numpy_Pandas_Matplotlib_Webinar.ipynb
 ```
 💬 For More Information
